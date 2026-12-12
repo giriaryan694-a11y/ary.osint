@@ -19,7 +19,7 @@
             {"name": "Sherlock", "url": "https://github.com/sherlock-project/sherlock", "description": "CLI username search across 400+ sites"},
             {"name": "WhatsMyName.app", "url": "https://whatsmyname.app", "description": "Web-based username enumeration"},
             {"name": "UserSearch.ai", "url": "https://usersearch.ai/"},
-            {"name": "UserSearch.org", "url": "https://usersearch.org"},
+            {"name": "UserSearch.com", "url": "https://usersearch.com/"},
             {"name": "Social-Searcher", "url": "https://social-searcher.com/"},
             {"name": "XCancel (Twitter checks)", "url": "https://xcancel.com/"},
             {"name": "OSINT-CSE", "url": "https://github.com/paulpogoda/OSINT-CSE"},
